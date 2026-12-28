@@ -16,16 +16,16 @@ DEFAULT_VIDEO = "ensyutu.mov"
 # special_video: 特殊演出の動画ファイル名またはURL（不要なら省略またはNone）
 # special_prob : 特殊演出が発生する確率（0.0 〜 1.0。70%なら 0.7）
 OMIKUJI_LIST = [
-    {"name": "超吉",   "weight": 2,  "image": "tyoukiti.png", "special_video": "putyun.mov", "special_prob": 0.6},
-    {"name": "大大吉", "weight": 5,  "image": "daidaikiti.png", "special_video": "gekiatu.mov", "special_prob": 0.6},
-    {"name": "大吉",   "weight": 15, "image": "daikiti.png"},
-    {"name": "中吉",   "weight": 15, "image": "tyuukiti.png"},
-    {"name": "吉",     "weight": 20, "image": "kiti.png"},
-    {"name": "小吉",   "weight": 15, "image": "syoukiti.png"},
-    {"name": "凶",     "weight": 15, "image": "kyou.png"},
-    {"name": "大凶",   "weight": 7,  "image": "daikyou.png"},
-    {"name": "大大凶", "weight": 4,  "image": "daidaikyou.png"},
-    {"name": "超凶",   "weight": 2,  "image": "tyoukyou.png"},
+    {"name": "超吉",   "weight": 10,  "image": "tyoukiti.png", "special_video": "putyun.mov", "special_prob": 0.6},
+    {"name": "大大吉", "weight": 10,  "image": "daidaikiti.png", "special_video": "gekiatu.mov", "special_prob": 0.6},
+    {"name": "大吉",   "weight": 10, "image": "daikiti.png"},
+    {"name": "中吉",   "weight": 10, "image": "tyuukiti.png"},
+    {"name": "吉",     "weight": 10, "image": "kiti.png"},
+    {"name": "小吉",   "weight": 10, "image": "syoukiti.png"},
+    {"name": "凶",     "weight": 10, "image": "kyou.png"},
+    {"name": "大凶",   "weight": 10,  "image": "daikyou.png"},
+    {"name": "大大凶", "weight": 10,  "image": "daidaikyou.png"},
+    {"name": "超凶",   "weight": 10,  "image": "tyoukyou.png"},
 ]
 
 # ==========================================
