@@ -22,7 +22,7 @@ OMIKUJI_LIST = [
     {"name": "中吉",   "weight": 20, "image": "tyuukiti.png"},
     {"name": "吉",     "weight": 20, "image": "kiti.png"},
     {"name": "小吉",   "weight": 15, "image": "syoukiti.png"},
-    {"name": "凶",     "weight": 15, "image": "kyou.pmg"},
+    {"name": "凶",     "weight": 15, "image": "kyou.png"},
     {"name": "大凶",   "weight": 6,  "image": "daikyou.png"},
     {"name": "大大凶", "weight": 3,  "image": "daidaikyou.png"},
     {"name": "超凶",   "weight": 1,  "image": "tyoukyou.png"},
